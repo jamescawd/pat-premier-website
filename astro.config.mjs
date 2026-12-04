@@ -11,7 +11,7 @@ import tailwindcss from '@tailwindcss/vite';
  * ALLOW_INDEXING  "true" only on the approved live deployment. Anything else
  *                 makes every page `noindex` and robots.txt `Disallow: /`.
  */
-const SITE_URL = process.env.SITE_URL?.replace(/\/$/, '') || 'http://localhost:4321';
+const SITE_URL = process.env.SITE_URL?.replace(/\/$/, '') || 'https://patpremier.net';
 const FONTS = {
   display: './node_modules/@fontsource-variable/archivo/files',
   body: './node_modules/@fontsource-variable/instrument-sans/files',

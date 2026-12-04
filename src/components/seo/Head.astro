@@ -19,7 +19,9 @@ export interface SeoProps {
 
 const { title, description, image, noindex = false, schema = [], type = 'website' } = Astro.props as SeoProps;
 const site = Astro.site ?? new URL('http://localhost:4321');
-const canonical = new URL(Astro.url.pathname.replace(/\/$/, '') || '/', site).href;
+// Build output ends in .html (and index.html for the homepage); the public address does not.
+const cleanPath = Astro.url.pathname.replace(/index\.html$/, '').replace(/\.html$/, '').replace(/\/$/, '');
+const canonical = new URL(cleanPath || '/', site).href;
 const fullTitle = pageTitle(title);
 const og = await getImage({ src: image ?? getMedia('slateReroof').src, width: 1200, height: 630, fit: 'cover', format: 'jpg' });
 const ogUrl = new URL(og.src, site).href;
