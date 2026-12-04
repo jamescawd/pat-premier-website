@@ -89,14 +89,13 @@ switches from "coming soon" to a review grid automatically.
 
 ## Test address (Cloudflare Workers)
 
-The Cloudflare project `pat-premier` builds the branch `ccr-5d86e5ee-3dx8z1`
-for testing (its production branch is set to that branch). Before launch, set
-the production branch back to `main` once this work is merged.
+This repository is the Pat Premier website on its own. The Cloudflare project
+`pat-premier` builds from `main`.
 
 ## Preview link (Cloudflare Pages)
 
-Create a separate Pages project from this repository: Workers & Pages →
-Create → Pages → Connect to Git → `jamescawd/cawley-tree-care`, then:
+Create a Pages project from this repository: Workers & Pages →
+Create → Pages → Connect to Git → `jamescawd/pat-premier-website`, then:
 
 | Setting                | Value              |
 | ---------------------- | ------------------ |
@@ -105,8 +104,7 @@ Create → Pages → Connect to Git → `jamescawd/cawley-tree-care`, then:
 | Framework preset       | Astro              |
 | Build command          | `pnpm build`       |
 | Build output directory | `dist`             |
-| Root directory         | `pat-premier`      |
-| Build watch paths      | include `pat-premier/*` |
+| Root directory         | *(leave empty)*    |
 
 Every branch push then gets a preview address such as
 `https://<branch>.pat-premier.pages.dev`. Previews stay out of Google (noindex,
