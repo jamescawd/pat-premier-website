@@ -2,7 +2,6 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import ServiceHero from '@/components/service/ServiceHero.astro';
 import Photo from '@/components/ui/Photo.astro';
-import Pending from '@/components/ui/Pending.astro';
 import CtaBand from '@/components/sections/CtaBand.astro';
 import SocialLinks from '@/components/ui/SocialLinks.astro';
 import { business } from '@/config/business';
@@ -147,7 +146,6 @@ const process = [
     </div>
   </section>
 
-  <!-- Company details awaiting confirmation. Never fill these with guesses. -->
   <section class="section" aria-labelledby="details-h">
     <div class="wrap grid gap-10 lg:grid-cols-12">
       <div class="lg:col-span-4">
@@ -170,22 +168,6 @@ const process = [
         <div class="grid gap-2 border-b border-line py-5 sm:grid-cols-3">
           <dt class="font-semibold text-ink">Work undertaken</dt>
           <dd class="sm:col-span-2">Residential and commercial roofing, building and interior work</dd>
-        </div>
-        <div class="grid gap-2 border-b border-line py-5 sm:grid-cols-3">
-          <dt class="font-semibold text-ink">Established</dt>
-          <dd class="sm:col-span-2">{business.established ?? <Pending what="year established" />}</dd>
-        </div>
-        <div class="grid gap-2 border-b border-line py-5 sm:grid-cols-3">
-          <dt class="font-semibold text-ink">Insurance</dt>
-          <dd class="sm:col-span-2"><Pending what="insurance details" /></dd>
-        </div>
-        <div class="grid gap-2 border-b border-line py-5 sm:grid-cols-3">
-          <dt class="font-semibold text-ink">Qualifications &amp; memberships</dt>
-          <dd class="sm:col-span-2">{business.credentials.length ? business.credentials.join(', ') : <Pending what="qualifications and memberships" />}</dd>
-        </div>
-        <div class="grid gap-2 border-b border-line py-5 sm:grid-cols-3">
-          <dt class="font-semibold text-ink">The team</dt>
-          <dd class="sm:col-span-2"><Pending what="team introduction and photograph" /></dd>
         </div>
       </dl>
     </div>

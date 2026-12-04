@@ -407,11 +407,6 @@ export const services: Service[] = [
           text: 'Glass-reinforced plastic laid as a single, seamless surface and finished with matching trims. Well suited to extensions, dormers and garages.',
           confirmed: true,
         },
-        {
-          title: 'Other flat roof systems',
-          text: 'Details of any additional systems offered (for example EPDM rubber membrane or torch-on felt) are to be confirmed by Pat Premier.',
-          confirmed: false,
-        },
       ],
     },
     gallery: ['feltRoofBefore', 'flatRoofDeck', 'flatRoofFinished', 'extensionFlatRoofFascia'],

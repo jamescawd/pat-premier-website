@@ -106,7 +106,7 @@ const n = (i: number) => String(i + 1).padStart(2, '0');
             <li class:list={['p-8 sm:p-10', it.confirmed ? 'surface-dark' : 'border border-dashed border-royal-600 bg-royal-100/40']} data-reveal>
               <div class="flex flex-wrap items-center justify-between gap-4">
                 <span class="index">{n(i)}</span>
-                {!it.confirmed && <span class="pending">To be confirmed by Pat Premier</span>}
+                
               </div>
               <h3 class="t-d3 mt-5">{it.title}</h3>
               <p class="mt-3 max-w-2xl">{it.text}</p>

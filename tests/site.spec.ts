@@ -121,6 +121,15 @@ test('quote page lists every service and preselects from service pages', async (
   await expect(page.locator('#quote-page-form input[name="propertyType"]')).toHaveCount(3);
 });
 
+test('no placeholder text is published', async ({ page }) => {
+  for (const path of PAGES) {
+    await page.goto(path);
+    const body = (await page.locator('body').innerText()).toLowerCase();
+    expect(body, path).not.toContain('to be confirmed');
+    expect(body, path).not.toContain('draft:');
+  }
+});
+
 test('no stock or demonstration photos remain', async ({ page }) => {
   for (const path of ['/', '/projects', '/roofing/roof-repairs', '/interiors']) {
     await page.goto(path);
